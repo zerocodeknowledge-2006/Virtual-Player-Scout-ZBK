@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large raw FIFA CSV excluded from tracking
+data/raw/fifa_players.csv

@@ -1,0 +1,25 @@
+Task,Model,Split,F1_Score,Precision_at_5,ROC_AUC,MAE,RMSE,R2,Silhouette_Score,Davies_Bouldin
+Classification,Random Forest,Train,0.9745,1.0,0.9992,,,,,
+Classification,Random Forest,Validation,0.9313,1.0,0.993,,,,,
+Classification,Random Forest,Test,0.8914,1.0,0.9907,,,,,
+Classification,Gradient Boosting,Train,0.9636,1.0,0.9988,,,,,
+Classification,Gradient Boosting,Validation,0.9131,1.0,0.9924,,,,,
+Classification,Gradient Boosting,Test,0.9025,1.0,0.9907,,,,,
+Classification,KNN,Train,0.9266,1.0,0.9935,,,,,
+Classification,KNN,Validation,0.8812,1.0,0.9814,,,,,
+Classification,KNN,Test,0.9027,1.0,0.986,,,,,
+Regression,Random Forest,Train,,,,544119.99,1300971.0,0.986,,
+Regression,Random Forest,Validation,,,,685065.59,1437734.63,0.9673,,
+Regression,Random Forest,Test,,,,994833.81,2753249.73,0.9571,,
+Regression,Gradient Boosting,Train,,,,630172.99,1159431.6,0.9888,,
+Regression,Gradient Boosting,Validation,,,,699563.73,1242891.24,0.9756,,
+Regression,Gradient Boosting,Test,,,,953665.92,2371970.75,0.9681,,
+Regression,KNN,Train,,,,3228299.98,5581577.38,0.7416,,
+Regression,KNN,Validation,,,,3201260.96,5332025.83,0.5506,,
+Regression,KNN,Test,,,,4173769.27,8125018.84,0.6262,,
+Clustering,K-Means (k=4),Train,,,,,,,0.286,1.1079
+Clustering,K-Means (k=4),Validation,,,,,,,0.2774,1.1425
+Clustering,K-Means (k=4),Test,,,,,,,0.2719,1.1252
+Tactical_Matcher,Cosine Similarity,Train,,0.7633,,,,,,
+Tactical_Matcher,Cosine Similarity,Validation,,0.6895,,,,,,
+Tactical_Matcher,Cosine Similarity,Test,,0.6763,,,,,,
